@@ -1,0 +1,10 @@
+"Model","Class","Avg_RMSE","Avg_F1"
+"XGB-Base","Hybrid",0.017463,0.726
+"GARCH","Baseline",0.016475,0.66
+"RA-XGB-Vol","Hybrid",0.017924,0.653
+"ARIMA","Baseline",0.016569,0.651
+"RA-XGB-Regime","Hybrid",0.016549,0.614
+"RA-XGB-Full","Hybrid",0.016598,0.591
+"RF","ML",0.019811,0.562
+"XGBoost","ML",0.021096,0.519
+"SVR","ML",0.021636,0.511

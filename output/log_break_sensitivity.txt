@@ -1,0 +1,78 @@
+utils.R loaded successfully.
+Warning messages:
+1: package 'MSGARCH' was built under R version 4.4.3 
+2: package 'depmixS4' was built under R version 4.4.3 
+3: package 'MSwM' was built under R version 4.4.3 
+4: package 'data.table' was built under R version 4.4.3 
+5: package 'ggplot2' was built under R version 4.4.3 
+6: package 'dplyr' was built under R version 4.4.2 
+================================================================
+BREAK DEFINITION SENSITIVITY ANALYSIS
+================================================================
+
+
+--- Corn ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 21 changepoints
+  Break rates: A(full)=9.72%, B(structural)=7.04%
+  Corn [Full_Composite]: F1=0.711 P=0.835 R=0.619 Break%=9.72%
+  Corn [Structural_Only]: F1=0.515 P=0.534 R=0.498 Break%=7.04%
+
+--- Oats ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 10 changepoints
+  Break rates: A(full)=6.87%, B(structural)=4.06%
+  Oats [Full_Composite]: F1=0.715 P=0.795 R=0.649 Break%=6.87%
+  Oats [Structural_Only]: F1=0.452 P=0.412 R=0.500 Break%=4.06%
+
+--- KC_HRW_Wheat ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 8 changepoints
+  Break rates: A(full)=5.59%, B(structural)=3.52%
+  KC_HRW_Wheat [Full_Composite]: F1=0.648 P=0.765 R=0.562 Break%=5.59%
+  KC_HRW_Wheat [Structural_Only]: F1=0.341 P=0.333 R=0.348 Break%=3.52%
+
+--- Rough_Rice ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 15 changepoints
+  Break rates: A(full)=8.10%, B(structural)=5.42%
+  Rough_Rice [Full_Composite]: F1=0.804 P=0.824 R=0.785 Break%=8.10%
+  Rough_Rice [Structural_Only]: F1=0.658 P=0.565 R=0.788 Break%=5.42%
+
+--- Feeder_Cattle ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 25 changepoints
+  Break rates: A(full)=10.76%, B(structural)=8.12%
+  Feeder_Cattle [Full_Composite]: F1=0.685 P=0.837 R=0.580 Break%=10.76%
+  Feeder_Cattle [Structural_Only]: F1=0.505 P=0.552 R=0.465 Break%=8.12%
+
+--- Soybeans ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 18 changepoints
+  Break rates: A(full)=8.79%, B(structural)=6.23%
+  Soybeans [Full_Composite]: F1=0.705 P=0.838 R=0.608 Break%=8.79%
+  Soybeans [Structural_Only]: F1=0.486 P=0.515 R=0.459 Break%=6.23%
+
+--- Soybean_Meal ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 14 changepoints
+  Break rates: A(full)=7.61%, B(structural)=5.15%
+  Soybean_Meal [Full_Composite]: F1=0.743 P=0.805 R=0.690 Break%=7.61%
+  Soybean_Meal [Structural_Only]: F1=0.563 P=0.529 R=0.601 Break%=5.15%
+
+--- Soybean_Oil ---
+  Bai-Perron: 5 breakpoints (weekly subsample)
+  PELT: 8 changepoints
+  Break rates: A(full)=5.19%, B(structural)=3.37%
+  Soybean_Oil [Full_Composite]: F1=0.669 P=0.759 R=0.598 Break%=5.19%
+  Soybean_Oil [Structural_Only]: F1=0.372 P=0.355 R=0.391 Break%=3.37%
+
+
+=== SUMMARY (averaged across commodities) ===
+       Definition Break_Rate  RMSE Precision Recall    F1   Lead
+1  Full_Composite   7.828656 0.018     0.807  0.636 0.710  0.262
+2 Structural_Only   5.363737 0.018     0.474  0.506 0.486 -0.050
+
+================================================================
+BREAK SENSITIVITY ANALYSIS COMPLETE
+================================================================

@@ -1,0 +1,151 @@
+Warning message:
+package 'MSGARCH' was built under R version 4.4.3 
+Loading required package: nnet
+Loading required package: MASS
+Loading required package: Rsolnp
+Loading required package: nlme
+Warning message:
+package 'depmixS4' was built under R version 4.4.3 
+Loading required package: parallel
+Warning message:
+package 'MSwM' was built under R version 4.4.3 
+Warning message:
+package 'data.table' was built under R version 4.4.3 
+
+Attaching package: 'zoo'
+
+The following objects are masked from 'package:data.table':
+
+    yearmon, yearqtr
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Warning message:
+package 'ggplot2' was built under R version 4.4.3 
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:data.table':
+
+    between, first, last
+
+The following object is masked from 'package:xgboost':
+
+    slice
+
+The following object is masked from 'package:nlme':
+
+    collapse
+
+The following object is masked from 'package:MASS':
+
+    select
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package 'dplyr' was built under R version 4.4.2 
+Loading required package: sandwich
+Successfully loaded changepoint package version 2.2.4
+ See NEWS for details of changes.
+================================================================
+REGIME-AWARE XGBOOST v2 — DYNAMIC REGIME FILTERING
+================================================================
+
+CLI override — running for: Soybean_Meal, Soybean_Oil 
+Break frequencies (composite):
+  Soybean_Meal: 231 breaks (5.69%)
+  Soybean_Oil: 145 breaks (3.57%)
+
+Setup: train=504, refit=126, n_refits=29, n_obs=4062
+
+========================================
+COMMODITY: Soybean_Meal 
+========================================
+  [1/29] train: 1-504 | test: 505-630
+converged at iteration 416 with logLik: 1733.899 
+  [2/29] train: 127-630 | test: 631-756
+converged at iteration 221 with logLik: 1713.673 
+  [3/29] train: 253-756 | test: 757-882
+  [4/29] train: 379-882 | test: 883-1008
+converged at iteration 75 with logLik: 1650.098 
+  [5/29] train: 505-1008 | test: 1009-1134
+converged at iteration 84 with logLik: 1650.721 
+  [6/29] train: 631-1134 | test: 1135-1260
+converged at iteration 34 with logLik: 1559.667 
+  [7/29] train: 757-1260 | test: 1261-1386
+converged at iteration 35 with logLik: 1576.329 
+  [8/29] train: 883-1386 | test: 1387-1512
+converged at iteration 41 with logLik: 1595.214 
+  [9/29] train: 1009-1512 | test: 1513-1638
+converged at iteration 47 with logLik: 1657.467 
+  [10/29] train: 1135-1638 | test: 1639-1764
+converged at iteration 51 with logLik: 1642.445 
+  [11/29] train: 1261-1764 | test: 1765-1890
+converged at iteration 70 with logLik: 1810.696 
+  [12/29] train: 1387-1890 | test: 1891-2016
+converged at iteration 75 with logLik: 1846.481 
+  [13/29] train: 1513-2016 | test: 2017-2142
+converged at iteration 108 with logLik: 1838.151 
+  [14/29] train: 1639-2142 | test: 2143-2268
+converged at iteration 110 with logLik: 1876.602 
+  [15/29] train: 1765-2268 | test: 2269-2394
+converged at iteration 85 with logLik: 1935.801 
+  [16/29] train: 1891-2394 | test: 2395-2520
+converged at iteration 79 with logLik: 1945.068 
+  [17/29] train: 2017-2520 | test: 2521-2646
+converged at iteration 96 with logLik: 1969.744 
+  [18/29] train: 2143-2646 | test: 2647-2772
+converged at iteration 112 with logLik: 1966.94 
+  [19/29] train: 2269-2772 | test: 2773-2898
+converged at iteration 65 with logLik: 1893.125 
+  [20/29] train: 2395-2898 | test: 2899-3024
+converged at iteration 59 with logLik: 1841.663 
+  [21/29] train: 2521-3024 | test: 3025-3150
+converged at iteration 74 with logLik: 1732.016 
+  [22/29] train: 2647-3150 | test: 3151-3276
+converged at iteration 46 with logLik: 1641.638 
+  [23/29] train: 2773-3276 | test: 3277-3402
+converged at iteration 52 with logLik: 1623.076 
+  [24/29] train: 2899-3402 | test: 3403-3528
+converged at iteration 43 with logLik: 1625.917 
+  [25/29] train: 3025-3528 | test: 3529-3654
+converged at iteration 44 with logLik: 1620.843 
+  [26/29] train: 3151-3654 | test: 3655-3780
+converged at iteration 51 with logLik: 1645.451 
+  [27/29] train: 3277-3780 | test: 3781-3906
+converged at iteration 92 with logLik: 1724.53 
+  [28/29] train: 3403-3906 | test: 3907-4032
+converged at iteration 100 with logLik: 1746.512 
+  [29/29] train: 3529-4032 | test: 4033-4062
+converged at iteration 116 with logLik: 1518.34 
+
+--- Evaluating variants for Soybean_Meal ---
+  RA-XGB-Full: RMSE=0.01707 F1=0.551 Prec=0.611 Rec=0.502 Lead=0.1
+  RA-XGB-Regime: RMSE=0.01695 F1=0.605 Prec=0.663 Rec=0.557 Lead=0.2
+  RA-XGB-Vol: RMSE=0.02006 F1=0.741 Prec=0.743 Rec=0.740 Lead=0.2
+  XGB-Base: RMSE=0.01895 F1=0.756 Prec=0.749 Rec=0.763 Lead=0.0
+
+========================================
+COMMODITY: Soybean_Oil 
+========================================
+  [1/29] train: 1-504 | test: 505-630
+converged at iteration 180 with logLik: 1855.883 
+  [2/29] train: 127-630 | test: 631-756
+converged at iteration 189 with logLik: 1838.783 
+  [3/29] train: 253-756 | test: 757-882
+converged at iteration 214 with logLik: 1893.421 
+  [4/29] train: 379-882 | test: 883-1008
+Error in `[.data.frame`(post, , paste0("S", hv)) : 
+  undefined columns selected
+Calls: fit_hmm_probs -> [ -> [.data.frame
+In addition: There were 32 warnings (use warnings() to see them)
+Execution halted

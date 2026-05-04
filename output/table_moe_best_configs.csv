@@ -1,0 +1,3 @@
+"Model","Detection","Avg_F1","Avg_Prec","Avg_Rec","Avg_Lead","Avg_RMSE"
+"MoE-Soft","RegAdapt-lo2.25-hi2.50",0.702,0.714,0.692,0.2,0.017012
+"XGB-Base","Fixed-k2.50",0.7263,0.782,0.68,0.3,0.017481

@@ -1,0 +1,11 @@
+"Variant","Detection","Avg_F1"
+"XGB-Base","Adaptive-k2.5",0.722
+"XGB-Base","Residual-k2.5",0.722
+"MoE-Soft-Avg","Residual-k2.5",0.71
+"MoE-Hard-HMM","Adaptive-k2.5",0.708
+"MoE-Hard-HMM","Residual-k2.5",0.708
+"MoE-Soft-MSAR","Residual-k2.5",0.705
+"MoE-Soft-HMM","Residual-k2.5",0.703
+"MoE-Hard-Avg","Residual-k2.5",0.688
+"MoE-Hard-MSAR","Residual-k2.5",0.679
+"RA-XGB-Full","Residual-k2.5",0.597

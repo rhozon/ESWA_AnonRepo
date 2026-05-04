@@ -1,0 +1,7 @@
+"Commodity","Model","Detection","RMSE","Precision","Recall","F1","Lead"
+"Corn","XGB-Base","Fixed-k2.50",0.017675,0.844,0.673,0.749,-0.1
+"Corn","MoE-Soft","RegAdapt-lo2.25-hi2.50",0.017297,0.771,0.695,0.731,-0.1
+"Soybeans","XGB-Base","Fixed-k2.50",0.014303,0.769,0.678,0.72,0.4
+"Soybeans","MoE-Soft","RegAdapt-lo2.25-hi2.50",0.01391,0.749,0.72,0.734,0.2
+"Wheat","XGB-Base","Fixed-k2.50",0.020466,0.732,0.689,0.71,0.5
+"Wheat","MoE-Soft","RegAdapt-lo2.25-hi2.50",0.019828,0.621,0.662,0.641,0.5

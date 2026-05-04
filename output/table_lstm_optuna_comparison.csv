@@ -1,0 +1,4 @@
+Commodity,Baseline_RMSE,Optuna_RMSE,RMSE_Chg_Pct,Baseline_F1,Optuna_F1,F1_Chg_Pct
+Corn,0.01802,0.0168,-6.8,0.699,0.714,2.1
+Soybeans,0.0143,0.01352,-5.5,0.747,0.775,3.7
+Wheat,0.01972,0.01902,-3.5,0.63,0.669,6.2

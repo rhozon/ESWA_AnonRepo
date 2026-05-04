@@ -1,0 +1,61 @@
+"Variant","Method","Alpha","Avg_RMSE","Avg_Precision","Avg_Recall","Avg_F1","Avg_Lead","Avg_Coverage"
+"Cattle-RA-XGB-Full","Conformal",0.05,0.012345,0.59,0.706,0.643,0.3,0.94
+"Cattle-RA-XGB-Full","Fixed (k=2.5)",NA,0.012345,0.712,0.515,0.598,-0.1,0.967
+"Cattle-RA-XGB-Full","Conformal",0.1,0.012345,0.45,0.881,0.596,0.8,0.884
+"Cattle-RA-XGB-Full","Conformal",0.15,0.012345,0.349,0.925,0.507,1.2,0.825
+"Cattle-RA-XGB-Full","Conformal",0.2,0.012345,0.299,0.976,0.458,2,0.775
+"Cattle-XGB-Base","Fixed (k=2.5)",NA,0.012352,0.804,0.686,0.74,0.1,0.965
+"Cattle-XGB-Base","Conformal",0.05,0.012352,0.595,0.778,0.675,0.5,0.934
+"Cattle-XGB-Base","Conformal",0.1,0.012352,0.458,0.939,0.615,1,0.879
+"Cattle-XGB-Base","Conformal",0.15,0.012352,0.374,0.969,0.54,1.3,0.832
+"Cattle-XGB-Base","Conformal",0.2,0.012352,0.316,0.983,0.478,1.7,0.787
+"HRW-Wheat-RA-XGB-Full","Conformal",0.05,0.016683,0.343,0.585,0.432,0.6,0.944
+"HRW-Wheat-RA-XGB-Full","Fixed (k=2.5)",NA,0.016683,0.495,0.317,0.386,-0.3,0.98
+"HRW-Wheat-RA-XGB-Full","Conformal",0.1,0.016683,0.23,0.704,0.347,1.4,0.892
+"HRW-Wheat-RA-XGB-Full","Conformal",0.15,0.016683,0.201,0.894,0.328,1.8,0.84
+"HRW-Wheat-RA-XGB-Full","Conformal",0.2,0.016683,0.163,0.958,0.279,2.2,0.784
+"HRW-Wheat-XGB-Base","Fixed (k=2.5)",NA,0.019619,0.657,0.648,0.652,-0.1,0.974
+"HRW-Wheat-XGB-Base","Conformal",0.05,0.019619,0.388,0.754,0.512,0.6,0.937
+"HRW-Wheat-XGB-Base","Conformal",0.1,0.019619,0.279,0.859,0.421,1.4,0.893
+"HRW-Wheat-XGB-Base","Conformal",0.15,0.019619,0.228,0.915,0.365,1.7,0.856
+"HRW-Wheat-XGB-Base","Conformal",0.2,0.019619,0.184,0.972,0.309,2,0.806
+"Meal-RA-XGB-Full","Conformal",0.05,0.017584,0.527,0.795,0.634,1.2,0.937
+"Meal-RA-XGB-Full","Fixed (k=2.5)",NA,0.017584,0.667,0.53,0.59,0.3,0.971
+"Meal-RA-XGB-Full","Conformal",0.1,0.017584,0.415,0.904,0.569,1.8,0.896
+"Meal-RA-XGB-Full","Conformal",0.15,0.017584,0.314,0.95,0.472,2.3,0.843
+"Meal-RA-XGB-Full","Conformal",0.2,0.017584,0.251,0.963,0.398,2.7,0.791
+"Meal-XGB-Base","Fixed (k=2.5)",NA,0.018979,0.75,0.767,0.758,0,0.966
+"Meal-XGB-Base","Conformal",0.05,0.018979,0.529,0.845,0.65,1.3,0.931
+"Meal-XGB-Base","Conformal",0.1,0.018979,0.42,0.936,0.58,1.7,0.894
+"Meal-XGB-Base","Conformal",0.15,0.018979,0.314,0.995,0.477,2.4,0.834
+"Meal-XGB-Base","Conformal",0.2,0.018979,0.258,1,0.41,2.8,0.789
+"Oil-RA-XGB-Full","Fixed (k=2.5)",NA,0.012904,0.568,0.413,0.478,1.3,0.983
+"Oil-RA-XGB-Full","Conformal",0.05,0.012904,0.368,0.636,0.467,1.1,0.951
+"Oil-RA-XGB-Full","Conformal",0.1,0.012904,0.285,0.884,0.431,1.3,0.908
+"Oil-RA-XGB-Full","Conformal",0.15,0.012904,0.205,0.95,0.338,1.6,0.858
+"Oil-RA-XGB-Full","Conformal",0.2,0.012904,0.156,0.975,0.269,2.3,0.802
+"Oil-XGB-Base","Fixed (k=2.5)",NA,0.016489,0.683,0.587,0.631,0.1,0.979
+"Oil-XGB-Base","Conformal",0.05,0.016489,0.407,0.702,0.515,0.9,0.951
+"Oil-XGB-Base","Conformal",0.1,0.016489,0.272,0.909,0.418,1.2,0.9
+"Oil-XGB-Base","Conformal",0.15,0.016489,0.191,0.917,0.317,2.1,0.849
+"Oil-XGB-Base","Conformal",0.2,0.016489,0.161,1,0.278,2.3,0.802
+"RA-XGB-Full","Conformal",0.05,0.018877,0.539,0.761,0.631,0.8,0.94
+"RA-XGB-Full","Fixed (k=2.5)",NA,0.018877,0.661,0.578,0.616,0.2,0.966
+"RA-XGB-Full","Conformal",0.1,0.018877,0.403,0.862,0.546,1.5,0.894
+"RA-XGB-Full","Conformal",0.15,0.018877,0.31,0.932,0.465,2,0.841
+"RA-XGB-Full","Conformal",0.2,0.018877,0.26,0.965,0.409,2.4,0.796
+"Rice-RA-XGB-Full","Fixed (k=2.5)",NA,0.017088,0.717,0.669,0.692,0.6,0.963
+"Rice-RA-XGB-Full","Conformal",0.05,0.017088,0.501,0.777,0.609,1.4,0.923
+"Rice-RA-XGB-Full","Conformal",0.1,0.017088,0.39,0.888,0.542,2,0.874
+"Rice-RA-XGB-Full","Conformal",0.15,0.017088,0.316,0.926,0.472,2.3,0.83
+"Rice-RA-XGB-Full","Conformal",0.2,0.017088,0.273,0.955,0.425,2.7,0.79
+"Rice-XGB-Base","Fixed (k=2.5)",NA,0.017469,0.779,0.744,0.761,0.7,0.964
+"Rice-XGB-Base","Conformal",0.05,0.017469,0.529,0.711,0.607,1.5,0.933
+"Rice-XGB-Base","Conformal",0.1,0.017469,0.404,0.88,0.554,2.3,0.88
+"Rice-XGB-Base","Conformal",0.15,0.017469,0.32,0.905,0.473,2.5,0.835
+"Rice-XGB-Base","Conformal",0.2,0.017469,0.267,0.926,0.415,2.9,0.79
+"XGB-Base","Fixed (k=2.5)",NA,0.018802,0.776,0.692,0.731,0.2,0.968
+"XGB-Base","Conformal",0.05,0.018802,0.592,0.791,0.676,0.9,0.943
+"XGB-Base","Conformal",0.1,0.018802,0.428,0.907,0.58,1.5,0.896
+"XGB-Base","Conformal",0.15,0.018802,0.32,0.947,0.477,2,0.843
+"XGB-Base","Conformal",0.2,0.018802,0.264,0.97,0.414,2.5,0.797

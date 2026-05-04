@@ -1,0 +1,79 @@
+"Commodity","Variant","Method","Alpha","BlockSize","RMSE","Precision","Recall","F1","Lead","Coverage"
+"Corn","XGB-Base","Fixed (k=2.5)",NA,NA,0.017823,0.815,0.68,0.742,0.1,0.967
+"Corn","XGB-Base","Standard Conformal",0.03,NA,0.017823,0.74,0.695,0.717,0.4,0.961
+"Corn","XGB-Base","Block Conformal (b=5)",0.03,5,0.017823,0.868,0.372,0.521,-0.2,0.986
+"Corn","XGB-Base","Block Conformal (b=10)",0.03,10,0.017823,0.868,0.372,0.521,-0.2,0.986
+"Corn","XGB-Base","Adjusted Conformal (a_adj=0.021)",0.03,NA,0.017823,0.79,0.553,0.65,0.2,0.972
+"Corn","XGB-Base","Standard Conformal",0.05,NA,0.017823,0.658,0.782,0.715,1,0.944
+"Corn","XGB-Base","Block Conformal (b=5)",0.05,5,0.017823,0.868,0.372,0.521,-0.2,0.986
+"Corn","XGB-Base","Block Conformal (b=10)",0.05,10,0.017823,0.868,0.372,0.521,-0.2,0.986
+"Corn","XGB-Base","Adjusted Conformal (a_adj=0.035)",0.05,NA,0.017823,0.74,0.695,0.717,0.4,0.961
+"Corn","XGB-Base","Standard Conformal",0.1,NA,0.017823,0.494,0.921,0.643,1.6,0.896
+"Corn","XGB-Base","Block Conformal (b=5)",0.1,5,0.017823,0.79,0.553,0.65,0.2,0.972
+"Corn","XGB-Base","Block Conformal (b=10)",0.1,10,0.017823,0.868,0.372,0.521,-0.2,0.986
+"Corn","XGB-Base","Adjusted Conformal (a_adj=0.070)",0.1,NA,0.017823,0.577,0.85,0.687,1.3,0.923
+"Corn","RA-XGB-Full","Fixed (k=2.5)",NA,NA,0.018209,0.69,0.545,0.609,0.7,0.965
+"Corn","RA-XGB-Full","Standard Conformal",0.03,NA,0.018209,0.632,0.541,0.583,0.8,0.959
+"Corn","RA-XGB-Full","Block Conformal (b=5)",0.03,5,0.018209,0.822,0.312,0.452,-0.2,0.988
+"Corn","RA-XGB-Full","Block Conformal (b=10)",0.03,10,0.018209,0.822,0.312,0.452,-0.2,0.988
+"Corn","RA-XGB-Full","Adjusted Conformal (a_adj=0.021)",0.03,NA,0.018209,0.703,0.436,0.538,0.2,0.974
+"Corn","RA-XGB-Full","Standard Conformal",0.05,NA,0.018209,0.592,0.703,0.643,1,0.942
+"Corn","RA-XGB-Full","Block Conformal (b=5)",0.05,5,0.018209,0.822,0.312,0.452,-0.2,0.988
+"Corn","RA-XGB-Full","Block Conformal (b=10)",0.05,10,0.018209,0.822,0.312,0.452,-0.2,0.988
+"Corn","RA-XGB-Full","Adjusted Conformal (a_adj=0.035)",0.05,NA,0.018209,0.632,0.541,0.583,0.8,0.959
+"Corn","RA-XGB-Full","Standard Conformal",0.1,NA,0.018209,0.465,0.883,0.61,1.8,0.893
+"Corn","RA-XGB-Full","Block Conformal (b=5)",0.1,5,0.018209,0.725,0.455,0.559,0.4,0.975
+"Corn","RA-XGB-Full","Block Conformal (b=10)",0.1,10,0.018209,0.822,0.312,0.452,-0.2,0.988
+"Corn","RA-XGB-Full","Adjusted Conformal (a_adj=0.070)",0.1,NA,0.018209,0.544,0.838,0.66,1.5,0.919
+"Soybeans","XGB-Base","Fixed (k=2.5)",NA,NA,0.014467,0.768,0.692,0.728,0.4,0.97
+"Soybeans","XGB-Base","Standard Conformal",0.03,NA,0.014467,0.629,0.749,0.684,0.6,0.955
+"Soybeans","XGB-Base","Block Conformal (b=5)",0.03,5,0.014467,0.787,0.351,0.485,0.4,0.986
+"Soybeans","XGB-Base","Block Conformal (b=10)",0.03,10,0.014467,0.787,0.351,0.485,0.4,0.986
+"Soybeans","XGB-Base","Adjusted Conformal (a_adj=0.021)",0.03,NA,0.014467,0.677,0.645,0.66,0.5,0.966
+"Soybeans","XGB-Base","Standard Conformal",0.05,NA,0.014467,0.512,0.787,0.621,1.3,0.934
+"Soybeans","XGB-Base","Block Conformal (b=5)",0.05,5,0.014467,0.787,0.351,0.485,0.4,0.986
+"Soybeans","XGB-Base","Block Conformal (b=10)",0.05,10,0.014467,0.787,0.351,0.485,0.4,0.986
+"Soybeans","XGB-Base","Adjusted Conformal (a_adj=0.035)",0.05,NA,0.014467,0.629,0.749,0.684,0.6,0.955
+"Soybeans","XGB-Base","Standard Conformal",0.1,NA,0.014467,0.399,0.915,0.555,1.7,0.891
+"Soybeans","XGB-Base","Block Conformal (b=5)",0.1,5,0.014467,0.689,0.63,0.658,0.5,0.967
+"Soybeans","XGB-Base","Block Conformal (b=10)",0.1,10,0.014467,0.787,0.351,0.485,0.4,0.986
+"Soybeans","XGB-Base","Adjusted Conformal (a_adj=0.070)",0.1,NA,0.014467,0.455,0.839,0.59,1.6,0.917
+"Soybeans","RA-XGB-Full","Fixed (k=2.5)",NA,NA,0.013937,0.642,0.545,0.59,0.2,0.968
+"Soybeans","RA-XGB-Full","Standard Conformal",0.03,NA,0.013937,0.581,0.626,0.603,0.6,0.959
+"Soybeans","RA-XGB-Full","Block Conformal (b=5)",0.03,5,0.013937,0.664,0.412,0.509,0.7,0.979
+"Soybeans","RA-XGB-Full","Block Conformal (b=10)",0.03,10,0.013937,0.664,0.412,0.509,0.7,0.979
+"Soybeans","RA-XGB-Full","Adjusted Conformal (a_adj=0.021)",0.03,NA,0.013937,0.635,0.578,0.605,0.6,0.967
+"Soybeans","RA-XGB-Full","Standard Conformal",0.05,NA,0.013937,0.472,0.73,0.574,1.1,0.933
+"Soybeans","RA-XGB-Full","Block Conformal (b=5)",0.05,5,0.013937,0.664,0.412,0.509,0.7,0.979
+"Soybeans","RA-XGB-Full","Block Conformal (b=10)",0.05,10,0.013937,0.664,0.412,0.509,0.7,0.979
+"Soybeans","RA-XGB-Full","Adjusted Conformal (a_adj=0.035)",0.05,NA,0.013937,0.581,0.626,0.603,0.6,0.959
+"Soybeans","RA-XGB-Full","Standard Conformal",0.1,NA,0.013937,0.388,0.891,0.54,1.6,0.892
+"Soybeans","RA-XGB-Full","Block Conformal (b=5)",0.1,5,0.013937,0.642,0.578,0.608,0.6,0.968
+"Soybeans","RA-XGB-Full","Block Conformal (b=10)",0.1,10,0.013937,0.664,0.412,0.509,0.7,0.979
+"Soybeans","RA-XGB-Full","Adjusted Conformal (a_adj=0.070)",0.1,NA,0.013937,0.454,0.848,0.592,1.1,0.918
+"Wheat","XGB-Base","Fixed (k=2.5)",NA,NA,0.020472,0.736,0.722,0.729,0.9,0.973
+"Wheat","XGB-Base","Standard Conformal",0.03,NA,0.020472,0.485,0.629,0.548,0.8,0.957
+"Wheat","XGB-Base","Block Conformal (b=5)",0.03,5,0.020472,0.677,0.417,0.516,1.1,0.983
+"Wheat","XGB-Base","Block Conformal (b=10)",0.03,10,0.020472,0.677,0.417,0.516,1.1,0.983
+"Wheat","XGB-Base","Adjusted Conformal (a_adj=0.021)",0.03,NA,0.020472,0.567,0.53,0.548,0.8,0.971
+"Wheat","XGB-Base","Standard Conformal",0.05,NA,0.020472,0.389,0.742,0.51,1.3,0.934
+"Wheat","XGB-Base","Block Conformal (b=5)",0.05,5,0.020472,0.677,0.417,0.516,1.1,0.983
+"Wheat","XGB-Base","Block Conformal (b=10)",0.05,10,0.020472,0.677,0.417,0.516,1.1,0.983
+"Wheat","XGB-Base","Adjusted Conformal (a_adj=0.035)",0.05,NA,0.020472,0.485,0.629,0.548,0.8,0.957
+"Wheat","XGB-Base","Standard Conformal",0.1,NA,0.020472,0.302,0.901,0.452,1.8,0.891
+"Wheat","XGB-Base","Block Conformal (b=5)",0.1,5,0.020472,0.584,0.53,0.556,0.8,0.972
+"Wheat","XGB-Base","Block Conformal (b=10)",0.1,10,0.020472,0.677,0.417,0.516,1.1,0.983
+"Wheat","XGB-Base","Adjusted Conformal (a_adj=0.070)",0.1,NA,0.020472,0.342,0.808,0.48,1.5,0.916
+"Wheat","RA-XGB-Full","Fixed (k=2.5)",NA,NA,0.019202,0.613,0.556,0.583,0.3,0.976
+"Wheat","RA-XGB-Full","Standard Conformal",0.03,NA,0.019202,0.503,0.53,0.516,0.9,0.968
+"Wheat","RA-XGB-Full","Block Conformal (b=5)",0.03,5,0.019202,0.557,0.291,0.383,0.6,0.985
+"Wheat","RA-XGB-Full","Block Conformal (b=10)",0.03,10,0.019202,0.557,0.291,0.383,0.6,0.985
+"Wheat","RA-XGB-Full","Adjusted Conformal (a_adj=0.021)",0.03,NA,0.019202,0.54,0.404,0.462,0.7,0.978
+"Wheat","RA-XGB-Full","Standard Conformal",0.05,NA,0.019202,0.401,0.715,0.514,1.1,0.942
+"Wheat","RA-XGB-Full","Block Conformal (b=5)",0.05,5,0.019202,0.557,0.291,0.383,0.6,0.985
+"Wheat","RA-XGB-Full","Block Conformal (b=10)",0.05,10,0.019202,0.557,0.291,0.383,0.6,0.985
+"Wheat","RA-XGB-Full","Adjusted Conformal (a_adj=0.035)",0.05,NA,0.019202,0.503,0.53,0.516,0.9,0.968
+"Wheat","RA-XGB-Full","Standard Conformal",0.1,NA,0.019202,0.309,0.874,0.457,1.7,0.899
+"Wheat","RA-XGB-Full","Block Conformal (b=5)",0.1,5,0.019202,0.55,0.404,0.466,0.7,0.979
+"Wheat","RA-XGB-Full","Block Conformal (b=10)",0.1,10,0.019202,0.557,0.291,0.383,0.6,0.985
+"Wheat","RA-XGB-Full","Adjusted Conformal (a_adj=0.070)",0.1,NA,0.019202,0.382,0.834,0.524,1,0.927

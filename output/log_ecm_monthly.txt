@@ -1,0 +1,142 @@
+utils.R loaded successfully.
+Warning messages:
+1: package 'MSGARCH' was built under R version 4.4.3 
+2: package 'depmixS4' was built under R version 4.4.3 
+3: package 'MSwM' was built under R version 4.4.3 
+4: package 'data.table' was built under R version 4.4.3 
+5: package 'ggplot2' was built under R version 4.4.3 
+6: package 'dplyr' was built under R version 4.4.2 
+Warning messages:
+1: package 'vars' was built under R version 4.4.3 
+2: package 'tempdisagg' was built under R version 4.4.3 
+3: package 'quantmod' was built under R version 4.4.2 
+================================================================
+ECM — MONTHLY DATA VIA CHOW-LIN DISAGGREGATION
+================================================================
+
+--- Loading CBOT data and aggregating to monthly ---
+Using cached CBOT monthly data.
+CBOT monthly: 2483 observations
+
+--- Loading FAOSTAT producer prices ---
+FAOSTAT annual: 1290 observations
+
+================================================================
+CHOW-LIN TEMPORAL DISAGGREGATION
+================================================================
+
+Pairs with >= 15 annual obs: 44
+  Argentina - Corn: 24 annual -> 174 monthly observations
+  Argentina - KC_HRW_Wheat: 24 annual -> 172 monthly observations
+  Argentina - Oats: 22 annual -> 182 monthly observations
+  Argentina - Soybeans: 24 annual -> 172 monthly observations
+  Brazil - Corn: 33 annual -> 294 monthly observations
+  Brazil - KC_HRW_Wheat: 28 annual -> 292 monthly observations
+  Brazil - Oats: 18 annual -> 302 monthly observations
+  Brazil - Soybeans: 33 annual -> 292 monthly observations
+  Egypt - Corn: 33 annual -> 282 monthly observations
+  Egypt - Feeder_Cattle: 30 annual -> 273 monthly observations
+  Egypt - KC_HRW_Wheat: 33 annual -> 280 monthly observations
+  Egypt - Soybeans: 30 annual -> 280 monthly observations
+  Ethiopia - Corn: 24 annual -> 222 monthly observations
+  Ethiopia - KC_HRW_Wheat: 24 annual -> 220 monthly observations
+  Ethiopia - Oats: 24 annual -> 230 monthly observations
+  Ethiopia - Soybeans: 24 annual -> 220 monthly observations
+  India - Corn: 17 annual -> 102 monthly observations
+  India - KC_HRW_Wheat: 18 annual -> 100 monthly observations
+  Indonesia - Corn: 34 annual -> 294 monthly observations
+  Indonesia - Soybeans: 34 annual -> 292 monthly observations
+  Mexico - Corn: 34 annual -> 294 monthly observations
+  Mexico - Feeder_Cattle: 34 annual -> 285 monthly observations
+  Mexico - KC_HRW_Wheat: 34 annual -> 292 monthly observations
+  Mexico - Oats: 34 annual -> 302 monthly observations
+  Mexico - Soybeans: 34 annual -> 292 monthly observations
+  Morocco - Corn: 34 annual -> 294 monthly observations
+  Morocco - Feeder_Cattle: 19 annual -> 285 monthly observations
+  Morocco - KC_HRW_Wheat: 34 annual -> 292 monthly observations
+  Morocco - Oats: 34 annual -> 302 monthly observations
+  Nigeria - Corn: 23 annual -> 246 monthly observations
+  Nigeria - Feeder_Cattle: 17 annual -> 93 monthly observations
+  Nigeria - KC_HRW_Wheat: 21 annual -> 160 monthly observations
+  Nigeria - Soybeans: 22 annual -> 160 monthly observations
+  Pakistan - Corn: 25 annual -> 294 monthly observations
+  Pakistan - KC_HRW_Wheat: 30 annual -> 292 monthly observations
+  Pakistan - Soybeans: 16 annual -> 124 monthly observations
+  Paraguay - Corn: 34 annual -> 294 monthly observations
+  Paraguay - KC_HRW_Wheat: 33 annual -> 292 monthly observations
+  Paraguay - Soybeans: 34 annual -> 292 monthly observations
+  South Africa - Corn: 34 annual -> 294 monthly observations
+  South Africa - Feeder_Cattle: 34 annual -> 285 monthly observations
+  South Africa - KC_HRW_Wheat: 34 annual -> 292 monthly observations
+  South Africa - Oats: 34 annual -> 302 monthly observations
+  South Africa - Soybeans: 34 annual -> 292 monthly observations
+
+Total monthly observations: 11025
+
+================================================================
+COINTEGRATION ANALYSIS (Monthly Data)
+================================================================
+
+Pairs with >= 60 monthly obs: 44
+
+  Argentina - Corn (n=174): Coint=YES, beta=0.830 [0.783,0.868], alpha=-0.0016 [-0.0286,0.0066], HL=440.0 mo.
+  Argentina - KC_HRW_Wheat (n=172): Coint=NO (trace=11.06, cv=19.96)
+  Argentina - Oats (n=182): Coint=NO (trace=16.25, cv=19.96)
+  Argentina - Soybeans (n=172): Coint=YES, beta=0.748 [0.708,0.796], alpha=-0.0042 [-0.0470,-0.0175], HL=164.2 mo.
+  Brazil - Corn (n=294): Coint=YES, beta=0.876 [0.560,0.875], alpha=-0.0008 [-0.0546,-0.0262], HL=891.3 mo.
+  Brazil - KC_HRW_Wheat (n=292): Coint=YES, beta=0.752 [0.478,0.902], alpha=-0.0033 [-0.0338,0.0047], HL=208.9 mo.
+  Brazil - Oats (n=302): Coint=NO (trace=12.08, cv=19.96)
+  Brazil - Soybeans (n=292): Coint=YES, beta=1.045 [1.010,1.101], alpha=-0.0263 [-0.0659,-0.0252], HL=26.0 mo.
+  Egypt - Corn (n=282): Coint=YES, beta=0.976 [0.842,1.096], alpha=-0.0073 [-0.0412,-0.0198], HL=94.9 mo.
+  Egypt - Feeder_Cattle (n=273): Coint=NO (trace=7.70, cv=19.96)
+  Egypt - KC_HRW_Wheat (n=280): Coint=YES, beta=0.780 [1.027,1.512], alpha=-0.0148 [-0.0380,-0.0183], HL=46.5 mo.
+  Egypt - Soybeans (n=280): Coint=NO (trace=19.80, cv=19.96)
+  Ethiopia - Corn (n=222): Coint=NO (trace=19.70, cv=19.96)
+  Ethiopia - KC_HRW_Wheat (n=220): Coint=NO (trace=16.84, cv=19.96)
+  Ethiopia - Oats (n=230): Coint=NO (trace=15.25, cv=19.96)
+  Ethiopia - Soybeans (n=220): Coint=NO (trace=19.50, cv=19.96)
+  India - Corn (n=102): Coint=NO (trace=16.24, cv=19.96)
+  India - KC_HRW_Wheat (n=100): alpha > 0, NO error correction
+  Indonesia - Corn (n=294): Coint=YES, beta=1.087 [-0.372,2.318], alpha=-0.0003 [-0.0099,0.0038], HL=2156.5 mo.
+  Indonesia - Soybeans (n=292): Coint=YES, beta=1.009 [-4.738,5.500], alpha=-0.0004 [-0.0218,0.0096], HL=1779.9 mo.
+  Mexico - Corn (n=294): Coint=NO (trace=16.43, cv=19.96)
+  Mexico - Feeder_Cattle (n=285): Coint=NO (trace=19.95, cv=19.96)
+  Mexico - KC_HRW_Wheat (n=292): Coint=NO (trace=17.22, cv=19.96)
+  Mexico - Oats (n=302): Coint=YES, beta=0.452 [0.543,0.796], alpha=-0.0126 [-0.0261,-0.0130], HL=54.7 mo.
+  Mexico - Soybeans (n=292): alpha > 0, NO error correction
+  Morocco - Corn (n=294): Coint=NO (trace=9.44, cv=19.96)
+  Morocco - Feeder_Cattle (n=285): Coint=NO (trace=19.03, cv=19.96)
+  Morocco - KC_HRW_Wheat (n=292): Coint=NO (trace=9.30, cv=19.96)
+  Morocco - Oats (n=302): Coint=YES, beta=0.290 [0.872,3.433], alpha=-0.0067 [-0.0061,-0.0002], HL=103.6 mo.
+  Nigeria - Corn (n=246): Coint=YES, beta=-0.100 [-0.364,0.037], alpha=-0.0232 [-0.1046,-0.0348], HL=29.5 mo.
+  Nigeria - Feeder_Cattle (n=93): alpha > 0, NO error correction
+  Nigeria - KC_HRW_Wheat (n=160): Coint=NO (trace=12.24, cv=19.96)
+  Nigeria - Soybeans (n=160): Coint=NO (trace=11.59, cv=19.96)
+  Pakistan - Corn (n=294): Coint=NO (trace=15.73, cv=19.96)
+  Pakistan - KC_HRW_Wheat (n=292): Coint=YES, beta=0.722 [0.482,1.283], alpha=-0.0095 [-0.0238,-0.0069], HL=72.9 mo.
+  Pakistan - Soybeans (n=124): Coint=NO (trace=14.83, cv=19.96)
+  Paraguay - Corn (n=294): Coint=YES, beta=0.809 [0.402,1.125], alpha=-0.0439 [-0.1080,-0.0566], HL=15.4 mo.
+  Paraguay - KC_HRW_Wheat (n=292): Coint=YES, beta=0.853 [0.955,1.346], alpha=-0.0269 [-0.0435,-0.0083], HL=25.4 mo.
+  Paraguay - Soybeans (n=292): Coint=YES, beta=1.113 [0.974,1.270], alpha=-0.0545 [-0.1577,-0.0608], HL=12.4 mo.
+  South Africa - Corn (n=294): Coint=YES, beta=0.548 [0.511,0.672], alpha=-0.0371 [-0.0719,-0.0422], HL=18.4 mo.
+  South Africa - Feeder_Cattle (n=285): Coint=NO (trace=19.75, cv=19.96)
+  South Africa - KC_HRW_Wheat (n=292): Coint=NO (trace=17.46, cv=19.96)
+  South Africa - Oats (n=302): Coint=YES, beta=0.899 [0.707,0.992], alpha=-0.0090 [-0.0584,-0.0267], HL=76.5 mo.
+  South Africa - Soybeans (n=292): Coint=YES, beta=0.710 [0.603,0.803], alpha=-0.0278 [-0.1065,-0.0564], HL=24.6 mo.
+
+--- Saving results ---
+--- Generating plots ---
+
+================================================================
+ECM MONTHLY ANALYSIS COMPLETE
+================================================================
+
+Total pairs tested: 44
+Cointegrated (5%): 22
+Valid ECM pairs (alpha < 0): 19
+Beta range: -0.100 to 1.113
+Alpha range: -0.0545 to -0.0003
+Half-life range: 12.4 to 2156.5 months
+
+Output files saved to: C:\Users\rodri/OneDrive - Grupo Marista/Doutorado/Artigo - Early Warnings for food security/commodity_regime_project/output 
+================================================================

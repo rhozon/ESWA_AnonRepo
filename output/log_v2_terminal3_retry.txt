@@ -1,0 +1,200 @@
+Warning message:
+package 'MSGARCH' was built under R version 4.4.3 
+Loading required package: nnet
+Loading required package: MASS
+Loading required package: Rsolnp
+Loading required package: nlme
+Warning message:
+package 'depmixS4' was built under R version 4.4.3 
+Loading required package: parallel
+Warning message:
+package 'MSwM' was built under R version 4.4.3 
+Warning message:
+package 'data.table' was built under R version 4.4.3 
+
+Attaching package: 'zoo'
+
+The following objects are masked from 'package:data.table':
+
+    yearmon, yearqtr
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Warning message:
+package 'ggplot2' was built under R version 4.4.3 
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:data.table':
+
+    between, first, last
+
+The following object is masked from 'package:xgboost':
+
+    slice
+
+The following object is masked from 'package:nlme':
+
+    collapse
+
+The following object is masked from 'package:MASS':
+
+    select
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package 'dplyr' was built under R version 4.4.2 
+Loading required package: sandwich
+Successfully loaded changepoint package version 2.2.4
+ See NEWS for details of changes.
+================================================================
+REGIME-AWARE XGBOOST v2 — DYNAMIC REGIME FILTERING
+================================================================
+
+CLI override — running for: Soybean_Oil 
+Break frequencies (composite):
+  Soybean_Oil: 145 breaks (3.57%)
+
+Setup: train=504, refit=126, n_refits=29, n_obs=4062
+
+========================================
+COMMODITY: Soybean_Oil 
+========================================
+  [1/29] train: 1-504 | test: 505-630
+converged at iteration 179 with logLik: 1855.883 
+  [2/29] train: 127-630 | test: 631-756
+converged at iteration 190 with logLik: 1838.783 
+  [3/29] train: 253-756 | test: 757-882
+converged at iteration 209 with logLik: 1893.421 
+  [4/29] train: 379-882 | test: 883-1008
+  [5/29] train: 505-1008 | test: 1009-1134
+converged at iteration 179 with logLik: 1943.78 
+  [6/29] train: 631-1134 | test: 1135-1260
+converged at iteration 474 with logLik: 1923.771 
+  [7/29] train: 757-1260 | test: 1261-1386
+converged at iteration 186 with logLik: 1920.669 
+  [8/29] train: 883-1386 | test: 1387-1512
+converged at iteration 182 with logLik: 1857.851 
+  [9/29] train: 1009-1512 | test: 1513-1638
+  [10/29] train: 1135-1638 | test: 1639-1764
+  [11/29] train: 1261-1764 | test: 1765-1890
+  [12/29] train: 1387-1890 | test: 1891-2016
+converged at iteration 168 with logLik: 1874.395 
+  [13/29] train: 1513-2016 | test: 2017-2142
+converged at iteration 233 with logLik: 1947.397 
+  [14/29] train: 1639-2142 | test: 2143-2268
+converged at iteration 207 with logLik: 1973.117 
+  [15/29] train: 1765-2268 | test: 2269-2394
+converged at iteration 324 with logLik: 2025.537 
+  [16/29] train: 1891-2394 | test: 2395-2520
+  [17/29] train: 2017-2520 | test: 2521-2646
+converged at iteration 122 with logLik: 1966.133 
+  [18/29] train: 2143-2646 | test: 2647-2772
+converged at iteration 148 with logLik: 1898.439 
+  [19/29] train: 2269-2772 | test: 2773-2898
+converged at iteration 51 with logLik: 1773.232 
+  [20/29] train: 2395-2898 | test: 2899-3024
+converged at iteration 65 with logLik: 1696.56 
+  [21/29] train: 2521-3024 | test: 3025-3150
+converged at iteration 70 with logLik: 1612.07 
+  [22/29] train: 2647-3150 | test: 3151-3276
+converged at iteration 123 with logLik: 1553.995 
+  [23/29] train: 2773-3276 | test: 3277-3402
+converged at iteration 212 with logLik: 1513.903 
+  [24/29] train: 2899-3402 | test: 3403-3528
+converged at iteration 122 with logLik: 1543.088 
+  [25/29] train: 3025-3528 | test: 3529-3654
+converged at iteration 101 with logLik: 1558.371 
+  [26/29] train: 3151-3654 | test: 3655-3780
+converged at iteration 335 with logLik: 1582.383 
+  [27/29] train: 3277-3780 | test: 3781-3906
+converged at iteration 116 with logLik: 1619.018 
+  [28/29] train: 3403-3906 | test: 3907-4032
+converged at iteration 424 with logLik: 1669.129 
+  [29/29] train: 3529-4032 | test: 4033-4062
+converged at iteration 119 with logLik: 1429.463 
+
+--- Evaluating variants for Soybean_Oil ---
+  RA-XGB-Full: RMSE=0.01241 F1=0.394 Prec=0.552 Rec=0.306 Lead=1.4
+  RA-XGB-Regime: RMSE=0.01252 F1=0.427 Prec=0.577 Rec=0.339 Lead=1.2
+  RA-XGB-Vol: RMSE=0.01686 F1=0.589 Prec=0.575 Rec=0.603 Lead=0.2
+  XGB-Base: RMSE=0.01635 F1=0.643 Prec=0.679 Rec=0.612 Lead=0.1
+There were 29 warnings (use warnings() to see them)
+
+================================================================
+ABLATION STUDY SUMMARY (v2 — dynamic regime)
+================================================================
+
+# A tibble: 4 × 9
+  Variant     Avg_RMSE Avg_MAE Avg_F1 Avg_Prec Avg_Rec Avg_Lead Avg_QL05 Avg_Deg
+  <chr>          <dbl>   <dbl>  <dbl>    <dbl>   <dbl>    <dbl>    <dbl>   <dbl>
+1 XGB-Base      0.0164 0.0123   0.643    0.679   0.612      0.1  0.00616    2.44
+2 RA-XGB-Vol    0.0169 0.0127   0.589    0.575   0.603      0.2  0.00654    2.38
+3 RA-XGB-Reg…   0.0125 0.00770  0.427    0.577   0.339      1.2  0.00386    2.48
+4 RA-XGB-Full   0.0124 0.00771  0.394    0.552   0.306      1.4  0.00390    2.46
+
+================================================================
+DIEBOLD-MARIANO TESTS
+================================================================
+
+--- DM test results (H0: equal accuracy, squared loss) ---
+    Commodity        Model1        Model2 DM_stat p_value        Better
+1 Soybean_Oil   RA-XGB-Full RA-XGB-Regime  -0.989  0.3226   RA-XGB-Full
+2 Soybean_Oil   RA-XGB-Full    RA-XGB-Vol -14.590  0.0000   RA-XGB-Full
+3 Soybean_Oil   RA-XGB-Full      XGB-Base -13.267  0.0000   RA-XGB-Full
+4 Soybean_Oil RA-XGB-Regime    RA-XGB-Vol -13.821  0.0000 RA-XGB-Regime
+5 Soybean_Oil RA-XGB-Regime      XGB-Base -12.911  0.0000 RA-XGB-Regime
+6 Soybean_Oil    RA-XGB-Vol      XGB-Base   4.551  0.0000      XGB-Base
+  Significant
+1            
+2         ***
+3         ***
+4         ***
+5         ***
+6         ***
+
+--- Feature importance analysis ---
+converged at iteration 120 with logLik: 1429.463 
+Warning message:
+In .local(object, ...) :
+  Argument 'type' not specified and will default to 'viterbi'. This default may change in future releases of depmixS4. Please see ?posterior for alternative options.
+Feature importance (gain):
+# A tibble: 9 × 2
+  Feature Avg_Gain
+  <chr>      <dbl>
+1 P_MSAR    0.221 
+2 P_HMM     0.128 
+3 Vol_MSG   0.117 
+4 lag2      0.104 
+5 lag1      0.0985
+6 lag3      0.0974
+7 lag5      0.0829
+8 RVol      0.0785
+9 lag4      0.074 
+Warning message:
+In file(file, "rt") :
+  cannot open file 'C:\Users\rodri/OneDrive - Grupo Marista/Doutorado/Artigo - Early Warnings for food security/commodity_regime_project/output/metrics_full.csv': No such file or directory
+
+--- Generating v2 plots ---
+
+================================================================
+HYBRID MODEL v2 COMPLETE
+================================================================
+Output files:
+  - table_hybrid_v2_results.csv
+  - table_hybrid_v2_ablation.csv
+  - table_dm_tests.csv
+  - table_feature_importance.csv
+  - table_hybrid_v2_combined.csv
+  - fig_ablation_v2.png
+  - fig_feature_importance.png
+  - fig_hybrid_v2_comparison.png

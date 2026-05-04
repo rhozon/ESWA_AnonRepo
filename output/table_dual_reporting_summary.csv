@@ -1,0 +1,5 @@
+"Model","Break_Type","Avg_RMSE","Avg_Precision","Avg_Recall","Avg_F1","Avg_Lead","Avg_Break_Rate"
+"RA-XGB-Full","Composite",0.0161,0.666,0.5,0.568,0.3,5.92
+"RA-XGB-Full","Structural",0.0161,0.396,0.43,0.409,0.1,3.88
+"XGB-Base","Composite",0.01757,0.768,0.671,0.715,0.1,5.92
+"XGB-Base","Structural",0.01757,0.451,0.562,0.497,-0.3,3.88

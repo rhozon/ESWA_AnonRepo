@@ -1,0 +1,9 @@
+{
+  "hidden_dim": 64,
+  "num_layers": 1,
+  "lr": 0.000195213453848635,
+  "dropout": 0.46795939388847463,
+  "epochs": 25,
+  "seq_len": 5,
+  "batch_size": 64
+}

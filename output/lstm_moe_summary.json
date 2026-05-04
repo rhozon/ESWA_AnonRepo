@@ -1,0 +1,35 @@
+{
+  "model": "LSTM-MoE",
+  "hyperparams": {
+    "hidden_dim": 64,
+    "num_layers": 1,
+    "lr": 0.000195213453848635,
+    "dropout": 0.46795939388847463,
+    "epochs": 25,
+    "seq_len": 5,
+    "batch_size": 64
+  },
+  "hmm": {
+    "n_states": 2,
+    "n_iter": 50,
+    "cov_type": "diag"
+  },
+  "walk_forward": {
+    "train_win": 504,
+    "refit_every": 126
+  },
+  "detection": {
+    "kappa": 2.5,
+    "rolling_win": 63,
+    "tol": 5
+  },
+  "avg_metrics": {
+    "RMSE": 0.01654,
+    "Precision": 0.881,
+    "Recall": 0.681,
+    "F1": 0.766,
+    "MeanGate": 0.5
+  },
+  "runtime_minutes": 16.0,
+  "n_commodities": 8
+}

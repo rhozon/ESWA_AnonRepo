@@ -1,0 +1,111 @@
+utils.R loaded successfully.
+Warning messages:
+1: package 'MSGARCH' was built under R version 4.4.3 
+2: package 'depmixS4' was built under R version 4.4.3 
+3: package 'MSwM' was built under R version 4.4.3 
+4: package 'data.table' was built under R version 4.4.3 
+5: package 'ggplot2' was built under R version 4.4.3 
+6: package 'dplyr' was built under R version 4.4.2 
+================================================================
+FFNN BASELINE — Feed-Forward Neural Network
+================================================================
+
+--- Loading data ---
+Data: 4062 observations, 2010-01-05 to 2026-02-19
+
+--- Walk-forward validation ---
+
+=== Corn ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.01952, F1=0.599, Prec=0.814, Rec=0.474, Lead=-0.8
+  LM: RMSE=0.01698, F1=0.701, Prec=0.872, Rec=0.586, Lead=-0.1
+
+=== Oats ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.02632, F1=0.667, Prec=0.809, Rec=0.567, Lead=-0.0
+  LM: RMSE=0.02297, F1=0.765, Prec=0.850, Rec=0.695, Lead=0.3
+
+=== KC_HRW_Wheat ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.02149, F1=0.565, Prec=0.705, Rec=0.472, Lead=-0.6
+  LM: RMSE=0.01845, F1=0.703, Prec=0.883, Rec=0.585, Lead=-0.4
+
+=== Rough_Rice ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.01870, F1=0.701, Prec=0.799, Rec=0.624, Lead=0.2
+  LM: RMSE=0.01623, F1=0.800, Prec=0.902, Rec=0.719, Lead=0.4
+
+=== Feeder_Cattle ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.01339, F1=0.660, Prec=0.858, Rec=0.536, Lead=-0.4
+  LM: RMSE=0.01144, F1=0.778, Prec=0.938, Rec=0.666, Lead=-0.1
+
+=== Soybeans ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.01587, F1=0.720, Prec=0.824, Rec=0.638, Lead=0.4
+  LM: RMSE=0.01356, F1=0.787, Prec=0.869, Rec=0.718, Lead=0.5
+
+=== Soybean_Meal ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.02049, F1=0.758, Prec=0.870, Rec=0.671, Lead=0.1
+  LM: RMSE=0.01794, F1=0.804, Prec=0.868, Rec=0.749, Lead=0.1
+
+=== Soybean_Oil ===
+  Refit 5/30 (train: 505-1008, test: 1009-1134)
+  Refit 10/30 (train: 1135-1638, test: 1639-1764)
+  Refit 15/30 (train: 1765-2268, test: 2269-2394)
+  Refit 20/30 (train: 2395-2898, test: 2899-3024)
+  Refit 25/30 (train: 3025-3528, test: 3529-3654)
+  Refit 30/30 (train: 3558-4061, test: 4062-4062)
+  FFNN: RMSE=0.01777, F1=0.581, Prec=0.720, Rec=0.488, Lead=0.7
+  LM: RMSE=0.01549, F1=0.722, Prec=0.881, Rec=0.612, Lead=0.0
+
+================================================================
+SUMMARY (averaged across commodities)
+================================================================
+
+# A tibble: 2 × 7
+  Model Avg_RMSE Avg_MAE Avg_Precision Avg_Recall Avg_F1 Avg_Lead
+  <chr>    <dbl>   <dbl>         <dbl>      <dbl>  <dbl>    <dbl>
+1 FFNN    0.0192  0.0137         0.8        0.559  0.656      0  
+2 LM      0.0166  0.0117         0.883      0.666  0.758      0.1
+
+--- Saving results ---
+
+Output files saved to: C:\Users\rodri/OneDrive - Grupo Marista/Doutorado/Artigo - Early Warnings for food security/commodity_regime_project/output 
+================================================================

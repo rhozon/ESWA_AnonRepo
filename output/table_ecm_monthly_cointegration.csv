@@ -1,0 +1,45 @@
+"Country","Commodity","N_Obs","Year_Range","Frequency","Local_I1","CBOT_I1","VAR_Lags","Johansen_Trace","Johansen_CV5","Cointegrated","Beta_LR"
+"Argentina","Corn",174,"2000-2014","Monthly",TRUE,TRUE,2,28.25,19.96,TRUE,0.83
+"Argentina","KC_HRW_Wheat",172,"2000-2014","Monthly",TRUE,TRUE,6,11.06,19.96,FALSE,0.986
+"Argentina","Oats",182,"1999-2014","Monthly",FALSE,TRUE,3,16.25,19.96,FALSE,0.241
+"Argentina","Soybeans",172,"2000-2014","Monthly",TRUE,TRUE,2,28.58,19.96,TRUE,0.748
+"Brazil","Corn",294,"2000-2024","Monthly",TRUE,TRUE,6,26.42,19.96,TRUE,0.876
+"Brazil","KC_HRW_Wheat",292,"2000-2024","Monthly",TRUE,TRUE,6,29.57,19.96,TRUE,0.752
+"Brazil","Oats",302,"1999-2024","Monthly",TRUE,TRUE,10,12.08,19.96,FALSE,1.119
+"Brazil","Soybeans",292,"2000-2024","Monthly",TRUE,TRUE,3,55.56,19.96,TRUE,1.045
+"Egypt","Corn",282,"2000-2023","Monthly",TRUE,TRUE,6,20.63,19.96,TRUE,0.976
+"Egypt","Feeder_Cattle",273,"2001-2023","Monthly",TRUE,TRUE,5,7.7,19.96,FALSE,0.884
+"Egypt","KC_HRW_Wheat",280,"2000-2023","Monthly",TRUE,TRUE,2,24.41,19.96,TRUE,0.78
+"Egypt","Soybeans",280,"2000-2023","Monthly",TRUE,TRUE,2,19.8,19.96,FALSE,1.277
+"Ethiopia","Corn",222,"2000-2018","Monthly",FALSE,TRUE,2,19.7,19.96,FALSE,1.036
+"Ethiopia","KC_HRW_Wheat",220,"2000-2018","Monthly",TRUE,TRUE,8,16.84,19.96,FALSE,1.059
+"Ethiopia","Oats",230,"1999-2018","Monthly",TRUE,TRUE,6,15.25,19.96,FALSE,1.42
+"Ethiopia","Soybeans",220,"2000-2018","Monthly",TRUE,TRUE,9,19.5,19.96,FALSE,1.181
+"India","Corn",102,"2000-2008","Monthly",TRUE,TRUE,5,16.24,19.96,FALSE,0.907
+"India","KC_HRW_Wheat",100,"2000-2008","Monthly",TRUE,TRUE,7,20.65,19.96,TRUE,0.787
+"Indonesia","Corn",294,"2000-2024","Monthly",TRUE,TRUE,4,22.34,19.96,TRUE,1.087
+"Indonesia","Soybeans",292,"2000-2024","Monthly",TRUE,TRUE,2,27.7,19.96,TRUE,1.009
+"Mexico","Corn",294,"2000-2024","Monthly",TRUE,TRUE,6,16.43,19.96,FALSE,0.847
+"Mexico","Feeder_Cattle",285,"2001-2024","Monthly",TRUE,TRUE,2,19.95,19.96,FALSE,0.688
+"Mexico","KC_HRW_Wheat",292,"2000-2024","Monthly",TRUE,TRUE,6,17.22,19.96,FALSE,1.299
+"Mexico","Oats",302,"1999-2024","Monthly",TRUE,TRUE,2,43.01,19.96,TRUE,0.452
+"Mexico","Soybeans",292,"2000-2024","Monthly",TRUE,TRUE,10,20.71,19.96,TRUE,0.953
+"Morocco","Corn",294,"2000-2024","Monthly",TRUE,TRUE,12,9.44,19.96,FALSE,14.275
+"Morocco","Feeder_Cattle",285,"2001-2024","Monthly",FALSE,TRUE,12,19.03,19.96,FALSE,0.157
+"Morocco","KC_HRW_Wheat",292,"2000-2024","Monthly",TRUE,TRUE,9,9.3,19.96,FALSE,6.391
+"Morocco","Oats",302,"1999-2024","Monthly",TRUE,TRUE,2,22.08,19.96,TRUE,0.29
+"Nigeria","Corn",246,"2000-2020","Monthly",FALSE,TRUE,3,31.57,19.96,TRUE,-0.1
+"Nigeria","Feeder_Cattle",93,"2001-2008","Monthly",TRUE,TRUE,12,22.3,19.96,TRUE,-0.205
+"Nigeria","KC_HRW_Wheat",160,"2000-2013","Monthly",TRUE,TRUE,6,12.24,19.96,FALSE,-0.304
+"Nigeria","Soybeans",160,"2000-2013","Monthly",TRUE,TRUE,2,11.59,19.96,FALSE,-0.036
+"Pakistan","Corn",294,"2000-2024","Monthly",TRUE,TRUE,2,15.73,19.96,FALSE,0.844
+"Pakistan","KC_HRW_Wheat",292,"2000-2024","Monthly",TRUE,TRUE,3,21.25,19.96,TRUE,0.722
+"Pakistan","Soybeans",124,"2000-2010","Monthly",TRUE,TRUE,3,14.83,19.96,FALSE,0.531
+"Paraguay","Corn",294,"2000-2024","Monthly",FALSE,TRUE,6,26.31,19.96,TRUE,0.809
+"Paraguay","KC_HRW_Wheat",292,"2000-2024","Monthly",TRUE,TRUE,2,42.99,19.96,TRUE,0.853
+"Paraguay","Soybeans",292,"2000-2024","Monthly",FALSE,TRUE,12,39.06,19.96,TRUE,1.113
+"South Africa","Corn",294,"2000-2024","Monthly",TRUE,TRUE,3,51.37,19.96,TRUE,0.548
+"South Africa","Feeder_Cattle",285,"2001-2024","Monthly",FALSE,TRUE,12,19.75,19.96,FALSE,-0.193
+"South Africa","KC_HRW_Wheat",292,"2000-2024","Monthly",TRUE,TRUE,6,17.46,19.96,FALSE,0.988
+"South Africa","Oats",302,"1999-2024","Monthly",TRUE,TRUE,6,20.4,19.96,TRUE,0.899
+"South Africa","Soybeans",292,"2000-2024","Monthly",FALSE,TRUE,12,28.61,19.96,TRUE,0.71

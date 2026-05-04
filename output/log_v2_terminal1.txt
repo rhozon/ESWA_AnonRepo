@@ -1,0 +1,274 @@
+Warning message:
+package 'MSGARCH' was built under R version 4.4.3 
+Loading required package: nnet
+Loading required package: MASS
+Loading required package: Rsolnp
+Loading required package: nlme
+Warning message:
+package 'depmixS4' was built under R version 4.4.3 
+Loading required package: parallel
+Warning message:
+package 'MSwM' was built under R version 4.4.3 
+Warning message:
+package 'data.table' was built under R version 4.4.3 
+
+Attaching package: 'zoo'
+
+The following objects are masked from 'package:data.table':
+
+    yearmon, yearqtr
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Warning message:
+package 'ggplot2' was built under R version 4.4.3 
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:data.table':
+
+    between, first, last
+
+The following object is masked from 'package:xgboost':
+
+    slice
+
+The following object is masked from 'package:nlme':
+
+    collapse
+
+The following object is masked from 'package:MASS':
+
+    select
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package 'dplyr' was built under R version 4.4.2 
+Loading required package: sandwich
+Successfully loaded changepoint package version 2.2.4
+ See NEWS for details of changes.
+================================================================
+REGIME-AWARE XGBOOST v2 — DYNAMIC REGIME FILTERING
+================================================================
+
+CLI override — running for: Corn, Oats, KC_HRW_Wheat 
+Break frequencies (composite):
+  Corn: 296 breaks (7.29%)
+  Oats: 214 breaks (5.27%)
+  KC_HRW_Wheat: 155 breaks (3.82%)
+
+Setup: train=504, refit=126, n_refits=29, n_obs=4062
+
+========================================
+COMMODITY: Corn 
+========================================
+  [1/29] train: 1-504 | test: 505-630
+converged at iteration 133 with logLik: 1567.575 
+  [2/29] train: 127-630 | test: 631-756
+converged at iteration 117 with logLik: 1577.095 
+  [3/29] train: 253-756 | test: 757-882
+converged at iteration 101 with logLik: 1613.282 
+  [4/29] train: 379-882 | test: 883-1008
+converged at iteration 90 with logLik: 1662.196 
+  [5/29] train: 505-1008 | test: 1009-1134
+converged at iteration 47 with logLik: 1701.789 
+  [6/29] train: 631-1134 | test: 1135-1260
+converged at iteration 36 with logLik: 1732.567 
+  [7/29] train: 757-1260 | test: 1261-1386
+converged at iteration 35 with logLik: 1752.29 
+  [8/29] train: 883-1386 | test: 1387-1512
+converged at iteration 39 with logLik: 1761.034 
+  [9/29] train: 1009-1512 | test: 1513-1638
+converged at iteration 82 with logLik: 1787.538 
+  [10/29] train: 1135-1638 | test: 1639-1764
+converged at iteration 107 with logLik: 1765.633 
+  [11/29] train: 1261-1764 | test: 1765-1890
+converged at iteration 81 with logLik: 1803.716 
+  [12/29] train: 1387-1890 | test: 1891-2016
+converged at iteration 143 with logLik: 1826.809 
+  [13/29] train: 1513-2016 | test: 2017-2142
+converged at iteration 70 with logLik: 1869.194 
+  [14/29] train: 1639-2142 | test: 2143-2268
+converged at iteration 109 with logLik: 1884.635 
+  [15/29] train: 1765-2268 | test: 2269-2394
+converged at iteration 91 with logLik: 1902.488 
+  [16/29] train: 1891-2394 | test: 2395-2520
+converged at iteration 88 with logLik: 1884.01 
+  [17/29] train: 2017-2520 | test: 2521-2646
+converged at iteration 63 with logLik: 1866.515 
+  [18/29] train: 2143-2646 | test: 2647-2772
+converged at iteration 94 with logLik: 1830.657 
+  [19/29] train: 2269-2772 | test: 2773-2898
+converged at iteration 91 with logLik: 1734.064 
+  [20/29] train: 2395-2898 | test: 2899-3024
+converged at iteration 57 with logLik: 1705.983 
+  [21/29] train: 2521-3024 | test: 3025-3150
+converged at iteration 97 with logLik: 1682.071 
+  [22/29] train: 2647-3150 | test: 3151-3276
+converged at iteration 84 with logLik: 1667.133 
+  [23/29] train: 2773-3276 | test: 3277-3402
+converged at iteration 65 with logLik: 1654.504 
+  [24/29] train: 2899-3402 | test: 3403-3528
+converged at iteration 30 with logLik: 1708.454 
+  [25/29] train: 3025-3528 | test: 3529-3654
+converged at iteration 32 with logLik: 1732.007 
+  [26/29] train: 3151-3654 | test: 3655-3780
+converged at iteration 35 with logLik: 1779.61 
+  [27/29] train: 3277-3780 | test: 3781-3906
+converged at iteration 38 with logLik: 1795.251 
+  [28/29] train: 3403-3906 | test: 3907-4032
+converged at iteration 36 with logLik: 1829.845 
+  [29/29] train: 3529-4032 | test: 4033-4062
+converged at iteration 213 with logLik: 1587.239 
+
+--- Evaluating variants for Corn ---
+  RA-XGB-Full: RMSE=0.01740 F1=0.644 Prec=0.728 Rec=0.578 Lead=0.3
+  RA-XGB-Regime: RMSE=0.01732 F1=0.643 Prec=0.736 Rec=0.571 Lead=0.2
+  RA-XGB-Vol: RMSE=0.01800 F1=0.661 Prec=0.792 Rec=0.567 Lead=-0.2
+  XGB-Base: RMSE=0.01761 F1=0.685 Prec=0.797 Rec=0.601 Lead=-0.1
+
+========================================
+COMMODITY: Oats 
+========================================
+  [1/29] train: 1-504 | test: 505-630
+converged at iteration 127 with logLik: 1543.403 
+  [2/29] train: 127-630 | test: 631-756
+converged at iteration 102 with logLik: 1572.235 
+  [3/29] train: 253-756 | test: 757-882
+converged at iteration 87 with logLik: 1593.905 
+  [4/29] train: 379-882 | test: 883-1008
+converged at iteration 62 with logLik: 1613.374 
+  [5/29] train: 505-1008 | test: 1009-1134
+converged at iteration 46 with logLik: 1540.109 
+  [6/29] train: 631-1134 | test: 1135-1260
+converged at iteration 87 with logLik: 1545.832 
+  [7/29] train: 757-1260 | test: 1261-1386
+converged at iteration 96 with logLik: 1531.887 
+  [8/29] train: 883-1386 | test: 1387-1512
+converged at iteration 263 with logLik: 1517.767 
+  [9/29] train: 1009-1512 | test: 1513-1638
+converged at iteration 76 with logLik: 1522.178 
+  [10/29] train: 1135-1638 | test: 1639-1764
+converged at iteration 184 with logLik: 1565.784 
+  [11/29] train: 1261-1764 | test: 1765-1890
+converged at iteration 124 with logLik: 1546.868 
+  [12/29] train: 1387-1890 | test: 1891-2016
+converged at iteration 86 with logLik: 1553.654 
+  [13/29] train: 1513-2016 | test: 2017-2142
+converged at iteration 95 with logLik: 1576.039 
+  [14/29] train: 1639-2142 | test: 2143-2268
+converged at iteration 106 with logLik: 1574.114 
+  [15/29] train: 1765-2268 | test: 2269-2394
+converged at iteration 102 with logLik: 1594.804 
+  [16/29] train: 1891-2394 | test: 2395-2520
+converged at iteration 84 with logLik: 1622.939 
+  [17/29] train: 2017-2520 | test: 2521-2646
+converged at iteration 103 with logLik: 1630.042 
+  [18/29] train: 2143-2646 | test: 2647-2772
+converged at iteration 62 with logLik: 1636.138 
+  [19/29] train: 2269-2772 | test: 2773-2898
+converged at iteration 50 with logLik: 1667.87 
+  [20/29] train: 2395-2898 | test: 2899-3024
+converged at iteration 76 with logLik: 1643.808 
+  [21/29] train: 2521-3024 | test: 3025-3150
+converged at iteration 177 with logLik: 1570.128 
+  [22/29] train: 2647-3150 | test: 3151-3276
+converged at iteration 36 with logLik: 1498.22 
+  [23/29] train: 2773-3276 | test: 3277-3402
+converged at iteration 40 with logLik: 1476.901 
+  [24/29] train: 2899-3402 | test: 3403-3528
+converged at iteration 38 with logLik: 1444.602 
+  [25/29] train: 3025-3528 | test: 3529-3654
+converged at iteration 38 with logLik: 1452.537 
+  [26/29] train: 3151-3654 | test: 3655-3780
+converged at iteration 35 with logLik: 1486.175 
+  [27/29] train: 3277-3780 | test: 3781-3906
+converged at iteration 114 with logLik: 1542.196 
+  [28/29] train: 3403-3906 | test: 3907-4032
+converged at iteration 129 with logLik: 1550.656 
+  [29/29] train: 3529-4032 | test: 4033-4062
+converged at iteration 140 with logLik: 1335.137 
+
+--- Evaluating variants for Oats ---
+  RA-XGB-Full: RMSE=0.02335 F1=0.669 Prec=0.718 Rec=0.626 Lead=-0.1
+  RA-XGB-Regime: RMSE=0.02314 F1=0.611 Prec=0.656 Rec=0.572 Lead=0.0
+  RA-XGB-Vol: RMSE=0.02406 F1=0.693 Prec=0.739 Rec=0.652 Lead=0.4
+  XGB-Base: RMSE=0.02402 F1=0.736 Prec=0.757 Rec=0.717 Lead=0.4
+
+========================================
+COMMODITY: KC_HRW_Wheat 
+========================================
+  [1/29] train: 1-504 | test: 505-630
+converged at iteration 307 with logLik: 1542.3 
+  [2/29] train: 127-630 | test: 631-756
+converged at iteration 178 with logLik: 1540.252 
+  [3/29] train: 253-756 | test: 757-882
+converged at iteration 156 with logLik: 1609.573 
+  [4/29] train: 379-882 | test: 883-1008
+converged at iteration 62 with logLik: 1720.854 
+  [5/29] train: 505-1008 | test: 1009-1134
+converged at iteration 70 with logLik: 1749.51 
+  [6/29] train: 631-1134 | test: 1135-1260
+converged at iteration 145 with logLik: 1782.252 
+  [7/29] train: 757-1260 | test: 1261-1386
+converged at iteration 117 with logLik: 1763.904 
+  [8/29] train: 883-1386 | test: 1387-1512
+converged at iteration 128 with logLik: 1746.553 
+  [9/29] train: 1009-1512 | test: 1513-1638
+converged at iteration 357 with logLik: 1689.793 
+  [10/29] train: 1135-1638 | test: 1639-1764
+  [11/29] train: 1261-1764 | test: 1765-1890
+converged at iteration 203 with logLik: 1688.337 
+  [12/29] train: 1387-1890 | test: 1891-2016
+converged at iteration 243 with logLik: 1731.526 
+  [13/29] train: 1513-2016 | test: 2017-2142
+converged at iteration 185 with logLik: 1692.823 
+  [14/29] train: 1639-2142 | test: 2143-2268
+converged at iteration 173 with logLik: 1677.178 
+  [15/29] train: 1765-2268 | test: 2269-2394
+converged at iteration 88 with logLik: 1659.378 
+  [16/29] train: 1891-2394 | test: 2395-2520
+converged at iteration 151 with logLik: 1647.53 
+  [17/29] train: 2017-2520 | test: 2521-2646
+converged at iteration 151 with logLik: 1623.142 
+  [18/29] train: 2143-2646 | test: 2647-2772
+converged at iteration 478 with logLik: 1641.399 
+  [19/29] train: 2269-2772 | test: 2773-2898
+converged at iteration 201 with logLik: 1626.032 
+  [20/29] train: 2395-2898 | test: 2899-3024
+  [21/29] train: 2521-3024 | test: 3025-3150
+converged at iteration 85 with logLik: 1553.706 
+  [22/29] train: 2647-3150 | test: 3151-3276
+converged at iteration 120 with logLik: 1525.406 
+  [23/29] train: 2773-3276 | test: 3277-3402
+converged at iteration 240 with logLik: 1510.707 
+  [24/29] train: 2899-3402 | test: 3403-3528
+converged at iteration 118 with logLik: 1515.417 
+  [25/29] train: 3025-3528 | test: 3529-3654
+converged at iteration 83 with logLik: 1496.981 
+  [26/29] train: 3151-3654 | test: 3655-3780
+converged at iteration 128 with logLik: 1588.251 
+  [27/29] train: 3277-3780 | test: 3781-3906
+converged at iteration 258 with logLik: 1620.622 
+  [28/29] train: 3403-3906 | test: 3907-4032
+converged at iteration 154 with logLik: 1667.05 
+  [29/29] train: 3529-4032 | test: 4033-4062
+converged at iteration 165 with logLik: 1435.511 
+
+--- Evaluating variants for KC_HRW_Wheat ---
+  RA-XGB-Full: RMSE=0.01590 F1=0.437 Prec=0.575 Rec=0.352 Lead=0.0
+  RA-XGB-Regime: RMSE=0.01549 F1=0.493 Prec=0.679 Rec=0.387 Lead=-0.1
+  RA-XGB-Vol: RMSE=0.02002 F1=0.657 Prec=0.698 Rec=0.620 Lead=-0.1
+  XGB-Base: RMSE=0.01959 F1=0.696 Prec=0.716 Rec=0.676 Lead=-0.2
+There were 50 or more warnings (use warnings() to see the first 50)
+Error: unexpected '}' in "  }"
+Execution halted

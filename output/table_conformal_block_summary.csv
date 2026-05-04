@@ -1,0 +1,9 @@
+"Variant","Method","Avg_Coverage","Avg_F1","Avg_Precision","Avg_Recall","Avg_Lead"
+"RA-XGB-Full","Block Conformal (b=10)",0.984,0.448,0.681,0.338,0.4
+"RA-XGB-Full","Block Conformal (b=5)",0.984,0.448,0.681,0.338,0.4
+"RA-XGB-Full","Adjusted Conformal (a_adj=0.035)",0.962,0.567,0.572,0.566,0.8
+"RA-XGB-Full","Standard Conformal",0.939,0.577,0.488,0.716,1.1
+"XGB-Base","Block Conformal (b=10)",0.985,0.507,0.777,0.38,0.4
+"XGB-Base","Block Conformal (b=5)",0.985,0.507,0.777,0.38,0.4
+"XGB-Base","Adjusted Conformal (a_adj=0.035)",0.958,0.65,0.618,0.691,0.6
+"XGB-Base","Standard Conformal",0.937,0.615,0.52,0.77,1.2

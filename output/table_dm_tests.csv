@@ -1,0 +1,7 @@
+"Commodity","Model1","Model2","DM_stat","p_value","Better","Significant"
+"Soybean_Oil","RA-XGB-Full","RA-XGB-Regime",-0.989,0.3226,"RA-XGB-Full",""
+"Soybean_Oil","RA-XGB-Full","RA-XGB-Vol",-14.59,0,"RA-XGB-Full","***"
+"Soybean_Oil","RA-XGB-Full","XGB-Base",-13.267,0,"RA-XGB-Full","***"
+"Soybean_Oil","RA-XGB-Regime","RA-XGB-Vol",-13.821,0,"RA-XGB-Regime","***"
+"Soybean_Oil","RA-XGB-Regime","XGB-Base",-12.911,0,"RA-XGB-Regime","***"
+"Soybean_Oil","RA-XGB-Vol","XGB-Base",4.551,0,"XGB-Base","***"

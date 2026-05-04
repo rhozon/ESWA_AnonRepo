@@ -1,0 +1,11 @@
+"Expert","Feature","Avg_Gain"
+"High-Vol","lag3",0.2457
+"High-Vol","lag4",0.2364
+"High-Vol","lag2",0.178
+"High-Vol","lag5",0.1719
+"High-Vol","lag1",0.1681
+"Low-Vol","lag1",0.2129
+"Low-Vol","lag2",0.203
+"Low-Vol","lag3",0.1985
+"Low-Vol","lag4",0.1959
+"Low-Vol","lag5",0.1897
